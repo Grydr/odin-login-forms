@@ -1,0 +1,149 @@
+@font-face {
+  font-family: 'Tektur';
+  src: url('assets/Tektur/static/Tektur-Regular.ttf') format('opentype'),
+    url('assets/Tektur/Tektur-Regular.woff2') format('woff2'),
+    url('assets/Tektur/Tektur-Regular.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  font-family: 'Tektur';
+}
+
+*:not(dialog) {
+  margin: 0;
+}
+
+body {
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+h2 {
+  margin: 15px 0;
+}
+
+label {
+  display: inline-block;
+  text-transform: uppercase;
+}
+
+input {
+  min-width: 300px;
+  height: 30px;
+  border-radius: 5px;
+  border: 2px solid #E5E7EB;
+
+  &:invalid {
+    border: 2px solid red;
+  }
+
+  &:focus {
+    border: 0.5px solid lightskyblue;
+    box-shadow: 0 10 5;
+  }
+}
+
+#main-container {
+  display: flex;
+  min-height: 100vh;
+}
+
+#left-container {
+  background-image: url("assets/yakin-2.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+
+  flex-basis: 40%;
+  flex-grow: 1;
+  flex-shrink: 1;
+}
+
+#sidebar-logo {
+  margin-top: 50%;
+  display: flex;
+  justify-content: center;
+}
+
+#sidebar-logo>img {
+  max-width: 100px;
+}
+
+#sidebar-logo>span {
+  font-size: 5rem;
+  font-weight: 700;
+
+  color: white;
+}
+
+#form-container {
+  display: flex;
+  gap: 5rem;
+  margin-bottom: 2rem;
+}
+
+#left-form,
+#right-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+#left-form>div,
+#right-form>div {
+  display: flex;
+  flex-direction: column;
+}
+
+#right-container {
+  --lr-padding: 3rem;
+  display: flex;
+  flex-shrink: 3;
+  flex-direction: column;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+#right-container>#top-part {
+  padding: 0 var(--lr-padding) 0 var(--lr-padding);
+}
+
+#top-part>p {
+  font-size: 1.5rem;
+  font-weight: 800;
+}
+
+#right-container>#form-part {
+  padding: 0 var(--lr-padding);
+}
+
+#right-container>#bottom-part {
+  padding: 0 var(--lr-padding);
+}
+
+#bottom-part>button {
+  background-color: #596d48;
+  color: white;
+  font-size: 1.2rem;
+  width: 250px;
+  height: 50px;
+  border-radius: 10px;
+  box-shadow: 10px;
+
+  margin-bottom: 2rem;
+}
+
+#bottom-part>p>a {
+  color: #596d48;
+  text-decoration: none;
+}
+
+#bottom-part>p>a:hover {
+  text-decoration: underline;
+}

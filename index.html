@@ -9,8 +9,62 @@
 </head>
 
 <body>
-  
+  <div id="main-container">
+    <div id="left-container">
+      <div id="sidebar-logo">
+        <img src="assets/odin-lined.png" alt="TOP Logo">
+        <span>ODIN</span>
+      </div>
+    </div>
 
+    <div id="right-container">
+      <div id="top-part">
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sit omnis facere ad rem accusantium numquam velit
+          provident deleniti eligendi repudiandae, dolores blanditiis laborum quas architecto, voluptatem perspiciatis,
+          quibusdam reprehenderit temporibus.</p>
+      </div>
+
+      <div id="form-part">
+        <h2>Da Form</h2>
+        <form action="https://httpbin.org/post" method="post" id="form-container">
+          <div id="left-form">
+            <div>
+              <label for="first-name">First Name: </label>
+              <input type="text" id="first-name" name="first-name">
+            </div>
+            <div>
+              <label for="email">Email: </label>
+              <input type="email" id="email" name="email">
+            </div>
+            <div>
+              <label for="password">Password: </label>
+              <input minlength="8" type="password" id="password" name="password">
+            </div>
+          </div>
+
+          <div id="right-form">
+            <div>
+              <label for="last-name">Last Name: </label>
+              <input type="text" id="last-name" name="last-name">
+            </div>
+            <div>
+              <label for="phone-number">Phone Number: </label>
+              <input min="0" type="number" id="phone-number" name="phone-number">
+            </div>
+            <div>
+              <label for="confirm-password">Confirm Password: </label>
+              <input minlength="8" type="password" id="confirm-password" name="confirm-password">
+            </div>
+          </div>
+        </form>
+      </div>
+
+      <div id="bottom-part">
+        <button type="submit" form="form-container">Create Account</button>
+        <p>Already have an account? <a href="#">Log In</a></p>
+      </div>
+    </div>
+  </div>
 </body>
 
 </html>
